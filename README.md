@@ -1,5 +1,5 @@
 ## HELLO WORLD 👋
-Jovin Machenje - Tanzanian  Web developer and tech creator with over 1.5 years of experience building production-grade applications across website development.
+Jovin Machenje - Tanzanian  Web developer and tech creator with over 5 months of experience building production-grade applications across website development.
 
 ```typescript
 interface Developer {
@@ -11,10 +11,10 @@ interface Developer {
 }
 
 const me: Developer = {
-  name: "Jina Lako Hapa",
-  age: 25,
-  experience: "5+ years",
-  focus: ["Web Development", "Mobile Apps", "Cloud"],
+  name: "Jovin Machenje",
+  age: 18,
+  experience: "5+ months",
+  focus: ["Web Development"],
   location: "Tanzania",
 };
 
