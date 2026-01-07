@@ -1,4 +1,4 @@
-## Hi there 👋
+## HELLO WORLD 👋
 Jovin Machenje - Tanzanian  Web developer and tech creator with over 1.5 years of experience building production-grade applications across website development.
 
 ```typescript
